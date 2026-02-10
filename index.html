@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Felipe.exe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- DESKTOP -->
+  <div class="desktop">
+
+    <div class="icon" onclick="openWindow('systemInfo')">
+      <img src="./images/folder0.png">
+      <span>Meu Computador</span>
+    </div>
+
+    <div class="icon" onclick="openWindow('java')">
+      <img src="./images/folder.png">
+      <span>Java</span>
+    </div>
+
+    <div class="icon" onclick="openWindow('js')">
+      <img src="./images/folder1.png">
+      <span>JavaScript</span>
+    </div>
+
+    <div class="icon" onclick="openWindow('python')">
+      <img src="./images/folder2.png">
+      <span>Python</span>
+    </div>
+
+    <div class="icon" onclick="openWindow('spring')">
+      <img src="./images/folder3.png">
+      <span>Spring Boot</span>
+    </div>
+
+    <div class="icon" onclick="openWindow('ai')">
+      <img src="./images/folder4.png">
+      <span>IA</span>
+    </div>
+
+  </div>
+
+  <!-- PROPRIEDADES DO SISTEMA -->
+  <div class="window system-window" id="systemInfo">
+    <div class="title-bar">
+      <span>Propriedades do Sistema</span>
+      <button onclick="closeWindow('systemInfo')">X</button>
+    </div>
+
+    <div class="system-content">
+      <div class="system-left">
+        <img src="./images/windows-logo.png">
+      </div>
+
+      <div class="system-right">
+        <p><strong>Sistema:</strong><br>
+          Windows 98 Portfolio Edition
+        </p>
+
+        <p><strong>Usuário:</strong><br>
+          Felipe Carvalho
+        </p>
+
+        <p><strong>Mensagem:</strong><br>
+          Seja bem-vindo ao passado.<br>
+          Aqui estão todas as minhas habilidades.
+        </p>
+      </div>
+    </div>
+
+    <div class="system-footer">
+      <button onclick="closeWindow('systemInfo')">OK</button>
+    </div>
+  </div>
+
+  <!-- JANELAS DE SKILLS -->
+  <div class="window" id="java">
+    <div class="title-bar">
+      <span>Java</span>
+      <button onclick="closeWindow('java')">X</button>
+    </div>
+    <div class="window-content">
+      <ul>
+        <li>POO</li>
+        <li>APIs REST</li>
+        <li>JPA / Hibernate</li>
+        <li>Boas práticas</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="window" id="js">
+    <div class="title-bar">
+      <span>JavaScript</span>
+      <button onclick="closeWindow('js')">X</button>
+    </div>
+    <div class="window-content">
+      <ul>
+        <li>ES6+</li>
+        <li>DOM</li>
+        <li>Fetch API</li>
+        <li>Front-end</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="window" id="python">
+    <div class="title-bar">
+      <span>Python</span>
+      <button onclick="closeWindow('python')">X</button>
+    </div>
+    <div class="window-content">
+      <ul>
+        <li>Automação</li>
+        <li>Dados</li>
+        <li>Pandas</li>
+        <li>APIs</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="window" id="spring">
+    <div class="title-bar">
+      <span>Spring Boot</span>
+      <button onclick="closeWindow('spring')">X</button>
+    </div>
+    <div class="window-content">
+      <ul>
+        <li>REST</li>
+        <li>Security</li>
+        <li>JWT</li>
+        <li>MVC</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="window" id="ai">
+    <div class="title-bar">
+      <span>Inteligência Artificial</span>
+      <button onclick="closeWindow('ai')">X</button>
+    </div>
+    <div class="window-content">
+      <ul>
+        <li>Machine Learning</li>
+        <li>Análise</li>
+        <li>Modelos</li>
+        <li>IA aplicada</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- BARRA DE TAREFAS -->
+  <div class="taskbar">
+    <div class="start">Start</div>
+    <div class="clock" id="clock"></div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    function openWindow(id) {
+      document.getElementById(id).style.display = "block";
+    }
+
+    function closeWindow(id) {
+      document.getElementById(id).style.display = "none";
+    }
+
+    function updateClock() {
+      document.getElementById("clock").innerText =
+        new Date().toLocaleTimeString("pt-BR", {
+          hour: "2-digit",
+          minute: "2-digit"
+        });
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+
+</body>
+</html>

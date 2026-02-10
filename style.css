@@ -1,0 +1,188 @@
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("./images/bliss.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "MS Sans Serif", Tahoma, sans-serif;
+  overflow: hidden;
+}
+
+
+.desktop {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 25px;
+  padding: 20px;
+}
+
+.icon {
+  text-align: center;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.icon img {
+  width: 48px;
+}
+
+.icon span {
+  display: block;
+  margin-top: 5px;
+  text-shadow: 1px 1px 2px black;
+}
+
+/* JANELA WINDOWS 98 */
+.window {
+  width: 320px;
+  background: #c0c0c0;
+  border: 2px solid black;
+  box-shadow: inset -2px -2px #808080, inset 2px 2px #ffffff;
+  position: absolute;
+  top: 120px;
+  left: 150px;
+  display: none;
+  z-index: 10;
+}
+
+.title-bar {
+  background: #000080;
+  color: white;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.title-bar button {
+  background: #c0c0c0;
+  border: 1px solid black;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.window-content {
+  padding: 10px;
+  font-size: 13px;
+}
+
+.window-content ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.window-content li {
+  margin-bottom: 6px;
+}
+
+/* BARRA DE TAREFAS */
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: #c0c0c0;
+  border-top: 2px solid white;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.start {
+  background: #c0c0c0;
+  border: 2px outset white;
+  padding: 4px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.clock {
+  margin-left: auto;
+  padding-right: 10px;
+  font-size: 13px;
+}
+
+/* JANELA PROPRIEDADES DO SISTEMA */
+.system-window {
+  width: 520px;
+  background: #c0c0c0;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  z-index: 100;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  border-bottom: 2px solid #808080;
+  padding-left: 6px;
+}
+
+.tab {
+  padding: 6px 12px;
+  background: #c0c0c0;
+  border: 2px outset white;
+  margin-right: 4px;
+  font-size: 13px;
+  cursor: default;
+}
+
+.tab.active {
+  border-bottom: 2px solid #c0c0c0;
+  font-weight: bold;
+}
+
+/* CONTEÚDO */
+.system-content {
+  display: flex;
+  padding: 15px;
+  font-size: 13px;
+}
+
+.system-left {
+  width: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.system-left img {
+  width: 100px;
+}
+
+.system-right p {
+  margin-bottom: 12px;
+}
+
+/* RODAPÉ */
+.system-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  border-top: 2px solid white;
+}
+
+.system-footer button {
+  width: 80px;
+  background: #c0c0c0;
+  border: 2px outset white;
+  cursor: pointer;
+}
+
+/* BOTÕES DA TITLE BAR */
+.title-buttons button {
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+}
